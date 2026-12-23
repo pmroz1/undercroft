@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Gear" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/gear.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"cleaver"
+title = "Żar kuźni"
+slot = 0
+perk = "Wolny zamach. Ciężkie trafienie dłużej ogłusza."
+color = Color(0.906, 0.580, 0.310, 1)
+form = 1
+damage = 38
+reach = 2.45
+cost = 25
+windup = 0.35
+recovery = 0.49

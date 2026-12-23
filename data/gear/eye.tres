@@ -1,0 +1,12 @@
+[gd_resource type="Resource" script_class="Gear" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/gear.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"eye"
+title = "Oko sowy"
+slot = 2
+perk = "Dłuższe okno parowania."
+color = Color(0.969, 0.765, 0.478, 1)
+parry_bonus = 0.045

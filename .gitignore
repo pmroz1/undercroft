@@ -1,0 +1,7 @@
+.godot/
+.tools/
+build/*
+!build/.gdignore
+*.tmp
+*.log
+__pycache__/

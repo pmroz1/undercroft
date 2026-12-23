@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Gear" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/gear.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"leather"
+title = "Kaftan wędrowca"
+slot = 1
+perk = "Lekki krok i tanie uniki."
+color = Color(0.769, 0.600, 0.455, 1)
+protection = 6
+speed = 1.09
+dodge_cost = 19

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Gear" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/gear.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"dawn"
+title = "Świt"
+slot = 0
+perk = "Wszechstronne cięcia i krótki powrót do gardy."
+color = Color(0.780, 0.659, 0.435, 1)
+form = 0
+damage = 24
+reach = 2.63
+cost = 16
+windup = 0.21
+recovery = 0.32

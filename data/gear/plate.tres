@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Gear" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://src/core/gear.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = &"plate"
+title = "Płyty z bazaltu"
+slot = 1
+perk = "Duża ochrona kosztem szybkości i uników."
+color = Color(0.584, 0.573, 0.773, 1)
+protection = 29
+speed = 0.87
+dodge_cost = 32
